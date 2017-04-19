@@ -4,7 +4,7 @@
   * www.adafruit.com/product/782
 * 2 cheap(ish) USB hubs
 * 6 cheap keyboards with at least one USB port
-* 6 goodish quality USB cables
+* 6 good(ish) quality USB cables
 * 6 3D printed stands for screens
 * Laptop with Linux
 ## How/What to Install
