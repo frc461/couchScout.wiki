@@ -1,25 +1,29 @@
 # Setup
+
 ## Hardware
 * USB + Serial Backpack Kit with 16x2 RGB backlight positive on LCD-Black on RGB
   * www.adafruit.com/product/782
-* 2 cheap(ish) USB hubs
-* 6 cheap keyboards with at least one USB port
-* 6 good(ish) quality USB cables
-* 6 3D printed stands for screens
+* 6 A-to-mini USB cables (for the displays)
+* 2 USB hubs
+* 6 keyboards, preferably with at least one USB port
+* 6 3D printed stands to attach screens to keyboards
 * Laptop with Linux
+
 ## How/What to Install
 * CouchDB
 * Ruby
-* Run Bundle Install to Install ALL Ruby Dependencies
-* User must have read access to event files (/dev/input)
+* Run `bundle install` to install Ruby libraries
+* User must have read access to input event files (`/dev/input/event*`)
   * On Ubuntu: can add user to input group
-    * sudo usermod - aG input [username]
+    * `sudo usermod - aG input $USER`
+
 ## Config YML
 * Includes:
   * Scout Names
   * Scout Input
   * Scout Role
   * Scout’s size and shape on Master screen
+
 ## Script Setups
 * Configtool
   * Run config tool
